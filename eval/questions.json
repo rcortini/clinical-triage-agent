@@ -1,0 +1,27 @@
+[
+  {
+    "id": "q1",
+    "question": "What phase 3 trials are currently recruiting for dapagliflozin in chronic kidney disease?",
+    "tags": ["phase_filter", "status_filter", "drug_query"]
+  },
+  {
+    "id": "q2",
+    "question": "What published results exist for semaglutide in heart failure with preserved ejection fraction?",
+    "tags": ["pubmed_heavy", "recent_evidence"]
+  },
+  {
+    "id": "q3",
+    "question": "Are there any completed phase 2 trials of CAR-T therapy for multiple myeloma?",
+    "tags": ["phase_filter", "status_filter", "oncology"]
+  },
+  {
+    "id": "q4",
+    "question": "What is the evidence for pembrolizumab in triple-negative breast cancer?",
+    "tags": ["pubmed_heavy", "oncology"]
+  },
+  {
+    "id": "q5",
+    "question": "Which trials are recruiting patients with treatment-resistant depression using psilocybin?",
+    "tags": ["status_filter", "psychiatry"]
+  }
+]

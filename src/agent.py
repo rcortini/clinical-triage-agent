@@ -1,8 +1,8 @@
 import os
 from anthropic import Anthropic
-from .apis import dispatch_tool
-from .logging_utils import log_step
-from .tools import TOOLS
+from apis import dispatch_tool
+from logging_utils import log_step
+from tools import TOOLS
 
 def run_agent(question: str, max_steps: int = 10) -> dict:
 
