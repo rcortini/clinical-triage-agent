@@ -1,1 +1,15 @@
 .env
+
+# virtual environment
+.venv/
+
+# Python build artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# logs
+*.log
+*.jsonl
